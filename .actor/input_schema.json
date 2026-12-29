@@ -1,0 +1,20 @@
+{
+  "title": "GetPermitDay Permits Summary Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "cities": {
+      "title": "Cities (optional filter)",
+      "type": "array",
+      "description": "Leave empty for all covered metros, or pass keys such as austin, collin, sanantonio, sanmarcos, fortworth, dallas, denver, raleigh, orlando.",
+      "editor": "stringList",
+      "default": ["austin", "collin", "sanantonio"]
+    },
+    "includeSamplePermits": {
+      "title": "Include sample permits",
+      "type": "boolean",
+      "description": "Emit up to 5 recent sample permit rows per city alongside the city summary.",
+      "default": true
+    }
+  }
+}

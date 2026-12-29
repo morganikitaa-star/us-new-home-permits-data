@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "us-new-home-building-permits-summary",
+  "title": "US New Home Building Permits (Texas & Major Metros)",
+  "description": "Live weekly counts, builder volume, phone coverage %, and sample new-home residential building permits across Austin, Collin County (Frisco/McKinney/Plano), San Antonio, Denver, Raleigh, Orlando, and more. Powered by GetPermitDay.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

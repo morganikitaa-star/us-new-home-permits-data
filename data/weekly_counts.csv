@@ -1,0 +1,205 @@
+city_key,city_name,week_start,new_home_permits
+alachua,"Alachua County, FL (Gainesville area)",2026-10-06,2
+alachua,"Alachua County, FL (Gainesville area)",2026-10-13,5
+alachua,"Alachua County, FL (Gainesville area)",2026-10-20,4
+alachua,"Alachua County, FL (Gainesville area)",2026-10-27,24
+alachua,"Alachua County, FL (Gainesville area)",2026-11-03,12
+alachua,"Alachua County, FL (Gainesville area)",2026-11-10,2
+alachua,"Alachua County, FL (Gainesville area)",2026-11-17,3
+alachua,"Alachua County, FL (Gainesville area)",2026-11-24,0
+alachua,"Alachua County, FL (Gainesville area)",2026-12-01,4
+alachua,"Alachua County, FL (Gainesville area)",2026-12-08,3
+alachua,"Alachua County, FL (Gainesville area)",2026-12-15,8
+alachua,"Alachua County, FL (Gainesville area)",2026-12-22,3
+anaheim,"Anaheim, CA",2026-10-06,1
+anaheim,"Anaheim, CA",2026-10-13,3
+anaheim,"Anaheim, CA",2026-10-20,0
+anaheim,"Anaheim, CA",2026-10-27,3
+anaheim,"Anaheim, CA",2026-11-03,2
+anaheim,"Anaheim, CA",2026-11-10,2
+anaheim,"Anaheim, CA",2026-11-17,6
+anaheim,"Anaheim, CA",2026-11-24,0
+anaheim,"Anaheim, CA",2026-12-01,1
+anaheim,"Anaheim, CA",2026-12-08,1
+anaheim,"Anaheim, CA",2026-12-15,1
+anaheim,"Anaheim, CA",2026-12-22,1
+austin,"Austin, TX",2026-10-06,23
+austin,"Austin, TX",2026-10-13,21
+austin,"Austin, TX",2026-10-20,35
+austin,"Austin, TX",2026-10-27,15
+austin,"Austin, TX",2026-11-03,21
+austin,"Austin, TX",2026-11-10,20
+austin,"Austin, TX",2026-11-17,36
+austin,"Austin, TX",2026-11-24,14
+austin,"Austin, TX",2026-12-01,19
+austin,"Austin, TX",2026-12-08,22
+austin,"Austin, TX",2026-12-15,15
+austin,"Austin, TX",2026-12-22,2
+capecoral,"Cape Coral, FL",2026-10-06,30
+capecoral,"Cape Coral, FL",2026-10-13,25
+capecoral,"Cape Coral, FL",2026-10-20,35
+capecoral,"Cape Coral, FL",2026-10-27,25
+capecoral,"Cape Coral, FL",2026-11-03,42
+capecoral,"Cape Coral, FL",2026-11-10,34
+capecoral,"Cape Coral, FL",2026-11-17,32
+capecoral,"Cape Coral, FL",2026-11-24,13
+capecoral,"Cape Coral, FL",2026-12-01,26
+capecoral,"Cape Coral, FL",2026-12-08,38
+capecoral,"Cape Coral, FL",2026-12-15,30
+capecoral,"Cape Coral, FL",2026-12-22,8
+collin,"Collin County, TX",2026-10-06,116
+collin,"Collin County, TX",2026-10-13,144
+collin,"Collin County, TX",2026-10-20,100
+collin,"Collin County, TX",2026-10-27,79
+collin,"Collin County, TX",2026-11-03,129
+collin,"Collin County, TX",2026-11-10,106
+collin,"Collin County, TX",2026-11-17,96
+collin,"Collin County, TX",2026-11-24,40
+collin,"Collin County, TX",2026-12-01,93
+collin,"Collin County, TX",2026-12-08,38
+collin,"Collin County, TX",2026-12-15,50
+collin,"Collin County, TX",2026-12-22,5
+denver,"Denver, CO",2026-10-06,20
+denver,"Denver, CO",2026-10-13,24
+denver,"Denver, CO",2026-10-20,12
+denver,"Denver, CO",2026-10-27,9
+denver,"Denver, CO",2026-11-03,12
+denver,"Denver, CO",2026-11-10,10
+denver,"Denver, CO",2026-11-17,16
+denver,"Denver, CO",2026-11-24,11
+denver,"Denver, CO",2026-12-01,5
+denver,"Denver, CO",2026-12-08,12
+denver,"Denver, CO",2026-12-15,13
+denver,"Denver, CO",2026-12-22,5
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-10-06,0
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-10-13,0
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-10-20,0
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-10-27,0
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-11-03,0
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-11-10,3
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-11-17,4
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-11-24,0
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-12-01,0
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-12-08,3
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-12-15,4
+dfwsuburbs,"Dallas-Fort Worth suburbs (Lancaster, Crowley), TX",2026-12-22,0
+fortworth,"Fort Worth, TX",2026-10-06,51
+fortworth,"Fort Worth, TX",2026-10-13,64
+fortworth,"Fort Worth, TX",2026-10-20,41
+fortworth,"Fort Worth, TX",2026-10-27,78
+fortworth,"Fort Worth, TX",2026-11-03,90
+fortworth,"Fort Worth, TX",2026-11-10,59
+fortworth,"Fort Worth, TX",2026-11-17,90
+fortworth,"Fort Worth, TX",2026-11-24,57
+fortworth,"Fort Worth, TX",2026-12-01,80
+fortworth,"Fort Worth, TX",2026-12-08,114
+fortworth,"Fort Worth, TX",2026-12-15,63
+fortworth,"Fort Worth, TX",2026-12-22,23
+mesa,"Mesa, AZ",2026-10-06,4
+mesa,"Mesa, AZ",2026-10-13,2
+mesa,"Mesa, AZ",2026-10-20,3
+mesa,"Mesa, AZ",2026-10-27,4
+mesa,"Mesa, AZ",2026-11-03,5
+mesa,"Mesa, AZ",2026-11-10,0
+mesa,"Mesa, AZ",2026-11-17,3
+mesa,"Mesa, AZ",2026-11-24,3
+mesa,"Mesa, AZ",2026-12-01,11
+mesa,"Mesa, AZ",2026-12-08,1
+mesa,"Mesa, AZ",2026-12-15,3
+mesa,"Mesa, AZ",2026-12-22,2
+miamidade,"Miami-Dade County, FL",2026-10-06,5
+miamidade,"Miami-Dade County, FL",2026-10-13,12
+miamidade,"Miami-Dade County, FL",2026-10-20,13
+miamidade,"Miami-Dade County, FL",2026-10-27,15
+miamidade,"Miami-Dade County, FL",2026-11-03,11
+miamidade,"Miami-Dade County, FL",2026-11-10,11
+miamidade,"Miami-Dade County, FL",2026-11-17,7
+miamidade,"Miami-Dade County, FL",2026-11-24,4
+miamidade,"Miami-Dade County, FL",2026-12-01,4
+miamidade,"Miami-Dade County, FL",2026-12-08,6
+miamidade,"Miami-Dade County, FL",2026-12-15,6
+miamidade,"Miami-Dade County, FL",2026-12-22,2
+nashville,"Nashville, TN",2026-10-06,39
+nashville,"Nashville, TN",2026-10-13,52
+nashville,"Nashville, TN",2026-10-20,35
+nashville,"Nashville, TN",2026-10-27,43
+nashville,"Nashville, TN",2026-11-03,54
+nashville,"Nashville, TN",2026-11-10,14
+nashville,"Nashville, TN",2026-11-17,23
+nashville,"Nashville, TN",2026-11-24,18
+nashville,"Nashville, TN",2026-12-01,22
+nashville,"Nashville, TN",2026-12-08,30
+nashville,"Nashville, TN",2026-12-15,39
+nashville,"Nashville, TN",2026-12-22,3
+orlando,"Orlando, FL",2026-10-06,6
+orlando,"Orlando, FL",2026-10-13,12
+orlando,"Orlando, FL",2026-10-20,28
+orlando,"Orlando, FL",2026-10-27,34
+orlando,"Orlando, FL",2026-11-03,22
+orlando,"Orlando, FL",2026-11-10,27
+orlando,"Orlando, FL",2026-11-17,12
+orlando,"Orlando, FL",2026-11-24,8
+orlando,"Orlando, FL",2026-12-01,21
+orlando,"Orlando, FL",2026-12-08,15
+orlando,"Orlando, FL",2026-12-15,18
+orlando,"Orlando, FL",2026-12-22,3
+philadelphia,"Philadelphia, PA",2026-10-06,12
+philadelphia,"Philadelphia, PA",2026-10-13,13
+philadelphia,"Philadelphia, PA",2026-10-20,29
+philadelphia,"Philadelphia, PA",2026-10-27,8
+philadelphia,"Philadelphia, PA",2026-11-03,23
+philadelphia,"Philadelphia, PA",2026-11-10,4
+philadelphia,"Philadelphia, PA",2026-11-17,23
+philadelphia,"Philadelphia, PA",2026-11-24,27
+philadelphia,"Philadelphia, PA",2026-12-01,14
+philadelphia,"Philadelphia, PA",2026-12-08,43
+philadelphia,"Philadelphia, PA",2026-12-15,25
+philadelphia,"Philadelphia, PA",2026-12-22,3
+raleigh,"Raleigh, NC",2026-10-06,4
+raleigh,"Raleigh, NC",2026-10-13,15
+raleigh,"Raleigh, NC",2026-10-20,17
+raleigh,"Raleigh, NC",2026-10-27,28
+raleigh,"Raleigh, NC",2026-11-03,18
+raleigh,"Raleigh, NC",2026-11-10,6
+raleigh,"Raleigh, NC",2026-11-17,9
+raleigh,"Raleigh, NC",2026-11-24,4
+raleigh,"Raleigh, NC",2026-12-01,9
+raleigh,"Raleigh, NC",2026-12-08,13
+raleigh,"Raleigh, NC",2026-12-15,10
+raleigh,"Raleigh, NC",2026-12-22,0
+sanantonio,"San Antonio, TX",2026-10-06,66
+sanantonio,"San Antonio, TX",2026-10-13,51
+sanantonio,"San Antonio, TX",2026-10-20,27
+sanantonio,"San Antonio, TX",2026-10-27,32
+sanantonio,"San Antonio, TX",2026-11-03,34
+sanantonio,"San Antonio, TX",2026-11-10,26
+sanantonio,"San Antonio, TX",2026-11-17,39
+sanantonio,"San Antonio, TX",2026-11-24,29
+sanantonio,"San Antonio, TX",2026-12-01,33
+sanantonio,"San Antonio, TX",2026-12-08,14
+sanantonio,"San Antonio, TX",2026-12-15,0
+sanantonio,"San Antonio, TX",2026-12-22,0
+sandiego,"San Diego County, CA",2026-10-06,1
+sandiego,"San Diego County, CA",2026-10-13,2
+sandiego,"San Diego County, CA",2026-10-20,4
+sandiego,"San Diego County, CA",2026-10-27,4
+sandiego,"San Diego County, CA",2026-11-03,6
+sandiego,"San Diego County, CA",2026-11-10,3
+sandiego,"San Diego County, CA",2026-11-17,6
+sandiego,"San Diego County, CA",2026-11-24,2
+sandiego,"San Diego County, CA",2026-12-01,6
+sandiego,"San Diego County, CA",2026-12-08,0
+sandiego,"San Diego County, CA",2026-12-15,3
+sandiego,"San Diego County, CA",2026-12-22,1
+sanmarcos,"San Marcos, TX",2026-10-06,4
+sanmarcos,"San Marcos, TX",2026-10-13,17
+sanmarcos,"San Marcos, TX",2026-10-20,2
+sanmarcos,"San Marcos, TX",2026-10-27,3
+sanmarcos,"San Marcos, TX",2026-11-03,5
+sanmarcos,"San Marcos, TX",2026-11-10,8
+sanmarcos,"San Marcos, TX",2026-11-17,24
+sanmarcos,"San Marcos, TX",2026-11-24,24
+sanmarcos,"San Marcos, TX",2026-12-01,7
+sanmarcos,"San Marcos, TX",2026-12-08,10
+sanmarcos,"San Marcos, TX",2026-12-15,5
+sanmarcos,"San Marcos, TX",2026-12-22,0
