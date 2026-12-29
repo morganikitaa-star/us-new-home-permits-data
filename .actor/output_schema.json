@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US New Home Building Permits Output",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Permits summary & samples dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
